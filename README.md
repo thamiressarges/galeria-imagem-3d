@@ -18,7 +18,7 @@ Ele consiste em uma **galeria de imagens em 3D**, onde cada obra de arte pode se
 ---
 
 🌐 **Projeto online**  
-[https://thamiressarges.github.io/galeria-imagem-3d-rotativa]  
+[https://thamiressarges.github.io/galeria-imagem-3d/]  
 
 ---
 
